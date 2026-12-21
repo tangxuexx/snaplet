@@ -1,19 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel>
 <title>Snaplet 更新</title><link>https://github.com/tangxuexx/snaplet/releases</link><language>zh-CN</language>
-<item><title>Snaplet 0.1.29</title><sparkle:version>32</sparkle:version>
-<sparkle:shortVersionString>0.1.29</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description sparkle:descriptionFormat="plain-text">Snaplet 0.1.29
+<item><title>Snaplet 0.1.30</title><sparkle:version>33</sparkle:version>
+<sparkle:shortVersionString>0.1.30</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description sparkle:descriptionFormat="plain-text">修复矩形标注拖动及缩放时，鼠标光标未正确切换的问题。
 
-- 新增跟随系统、浅色和暗黑主题，设置、工具栏、提示气泡和鼠标放大器同步适配。
-- 优化主题选择胶囊的布局与点击响应；浅色和暗黑主题分别保存选区边框颜色，暗黑默认使用中深灰色。
-- 收紧截图与钉图工具栏，增加分组分隔线，统一灰色选中背景和悬停反馈；进入工具栏时恢复箭头指针。
-- macOS 15 及以上使用系统原生八方向缩放光标，优化选区拖拽反馈。
-- 缩小鼠标放大器，去除上方画面的外围边框；浅色主题提示气泡改为深灰底白字。
-- 长截图工具栏改为左侧状态、右侧操作的紧凑布局。
-- 自动更新检查改为启动时检查一次、运行期间每 4 小时检查；关闭自动检查后不触发，下载和安装仍由用户确认。
-
-本版本沿用现有正式应用签名与 Sparkle 更新签名密钥。旧版本需先升级至本版，才会使用新的更新检查频率。
-
-支持 Apple Silicon、macOS 14 及以上。当前未使用 Apple Developer ID 签名或 Apple 公证。</description>
-<enclosure url="https://github.com/tangxuexx/snaplet/releases/download/v0.1.29/Snaplet-0.1.29-Mac-AppleSilicon.zip" type="application/octet-stream" sparkle:edSignature="s21SRGlWK89GG0KGqy17IWWM9/LtFXvFm633d/FlyNMEPUHW+nd7D32X7vnOUOBwoviR8JHoiMYMEOjx7hU7DA==" length="5675100"/></item></channel></rss>
+使用矩形工具时，鼠标移到框内或边线上会显示手形，按住即可移动整个框。移到八个控制点时，光标会提示对应的缩放方向。</description>
+<enclosure url="https://github.com/tangxuexx/snaplet/releases/download/v0.1.30/Snaplet-0.1.30-Mac-AppleSilicon.zip" type="application/octet-stream" sparkle:edSignature="SrOHu2kUFdZ5D+gcqF9RWdyhtN/V9MLqZFmYTLwppsxVbARv0twwuP5Kuwe/q2qA5HzfJ7tMDPy446Isp4hCDg==" length="5676489"/></item></channel></rss>
