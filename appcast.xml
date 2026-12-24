@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel>
 <title>Snaplet 更新</title><link>https://github.com/tangxuexx/snaplet/releases</link><language>zh-CN</language>
-<item><title>Snaplet 0.1.31</title><sparkle:version>34</sparkle:version>
-<sparkle:shortVersionString>0.1.31</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description sparkle:descriptionFormat="plain-text">修复整窗截图时，WPS 表格筛选框等下拉弹窗在确认选区后从截图中消失的问题。</description>
-<enclosure url="https://github.com/tangxuexx/snaplet/releases/download/v0.1.31/Snaplet-0.1.31-Mac-AppleSilicon.zip" type="application/octet-stream" sparkle:edSignature="LLPjh0QAZtgWB3cvot6OKRpFIkUxe5saC9aTEAH00bLaOmBZglyu2tuufBshp25K2fEj4hsqhRKibPhEBJjOAQ==" length="5678000"/></item></channel></rss>
+<item><title>Snaplet 0.1.32</title><sparkle:version>35</sparkle:version>
+<sparkle:shortVersionString>0.1.32</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description sparkle:descriptionFormat="plain-text">新增文件暂存架。按 ⌃⌥S 在屏幕右上角打开，或在 Finder 拖动文件时快速左右晃动鼠标，在指针附近唤出。
+
+可从多个文件夹收集文件，打开目标文件夹后逐个或批量拖出。支持移动和复制，按住 ⌥ 可临时复制。关闭暂存架不会删除原文件。
+
+1～5 项默认展开，从第 6 项起自动堆叠，点击即可展开查看。</description>
+<enclosure url="https://github.com/tangxuexx/snaplet/releases/download/v0.1.32/Snaplet-0.1.32-Mac-AppleSilicon.zip" type="application/octet-stream" sparkle:edSignature="F9C4Go5XwEh7n2rsPrkZ73WdVOwnqbchfIdwX1v/IAxWx7Dv1MrsyLkCQQoULnxCjDGY5fK913kjtw3Epbm2Cg==" length="5727974"/></item></channel></rss>
