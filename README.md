@@ -6,7 +6,7 @@
 
 轻量级 macOS 截图与标注工具。截取窗口或任意区域，标注、识别文字、翻译图片，也可以把复制的图片钉在屏幕上随时对照。中文界面，无需登录账号。
 
-**[⬇ 下载 Snaplet · Mac M 系列](https://github.com/tangxuexx/snaplet/releases/download/v0.1.30/Snaplet-0.1.30-Mac-AppleSilicon.dmg) · [使用与安装说明](使用说明.md) · [问题反馈](https://github.com/tangxuexx/snaplet/issues)**
+**[⬇ 下载 Snaplet · Mac M 系列](https://github.com/tangxuexx/snaplet/releases/download/v0.1.31/Snaplet-0.1.31-Mac-AppleSilicon.dmg) · [使用与安装说明](使用说明.md) · [问题反馈](https://github.com/tangxuexx/snaplet/issues)**
 
 > 本仓库用于发布安装包、使用说明和收集反馈，不包含 Snaplet 应用源码。
 
@@ -68,9 +68,9 @@
 截图和钉图使用独立快捷键，可在菜单栏的 **“设置与使用说明…”** 中修改或恢复默认。鼠标停留在工具栏图标上可查看用途。
 
 ## 下载与安装
-当前提供 **0.1.30 · Apple Silicon（M 系列）Mac** 版本。
+当前提供 **0.1.31 · Apple Silicon（M 系列）Mac** 版本。
 
-1. **[点击下载安装包](https://github.com/tangxuexx/snaplet/releases/download/v0.1.30/Snaplet-0.1.30-Mac-AppleSilicon.dmg)**。
+1. **[点击下载安装包](https://github.com/tangxuexx/snaplet/releases/download/v0.1.31/Snaplet-0.1.31-Mac-AppleSilicon.dmg)**。
 2. 打开 DMG，将左侧 `Snaplet` 拖到右侧“应用程序”。
 3. 打开应用并授权屏幕录制，按 **Option + A** 开始截图。
 
@@ -82,7 +82,7 @@
 
 已有应用内更新功能的用户：点击 **检查更新 → 下载并安装 → 安装并重新启动**。
 
-**0.1.30 沿用 0.1.27 的应用签名：** 从 0.1.27 更新通常无需重新授权录屏。更早版本若尚未完成签名迁移，更新后可能需要在系统设置中重新添加 Snaplet 录屏授权。系统图标可能需要重开设置后刷新。
+**0.1.31 沿用 0.1.27 的应用签名：** 从 0.1.27 更新通常无需重新授权录屏。更早版本若尚未完成签名迁移，更新后可能需要在系统设置中重新添加 Snaplet 录屏授权。系统图标可能需要重开设置后刷新。
 
 从 0.1.24 及更早版本升级：先退出旧版，下载安装包，拖入原安装位置并选择“替换”。这次升级后，就可以在菜单栏点击 **“检查更新…”**，下载新版并安装重启。设置中可选择是否自动检查更新。
 

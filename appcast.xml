@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel>
 <title>Snaplet 更新</title><link>https://github.com/tangxuexx/snaplet/releases</link><language>zh-CN</language>
-<item><title>Snaplet 0.1.30</title><sparkle:version>33</sparkle:version>
-<sparkle:shortVersionString>0.1.30</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description sparkle:descriptionFormat="plain-text">修复矩形标注拖动及缩放时，鼠标光标未正确切换的问题。
-
-使用矩形工具时，鼠标移到框内或边线上会显示手形，按住即可移动整个框。移到八个控制点时，光标会提示对应的缩放方向。</description>
-<enclosure url="https://github.com/tangxuexx/snaplet/releases/download/v0.1.30/Snaplet-0.1.30-Mac-AppleSilicon.zip" type="application/octet-stream" sparkle:edSignature="SrOHu2kUFdZ5D+gcqF9RWdyhtN/V9MLqZFmYTLwppsxVbARv0twwuP5Kuwe/q2qA5HzfJ7tMDPy446Isp4hCDg==" length="5676489"/></item></channel></rss>
+<item><title>Snaplet 0.1.31</title><sparkle:version>34</sparkle:version>
+<sparkle:shortVersionString>0.1.31</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description sparkle:descriptionFormat="plain-text">修复整窗截图时，WPS 表格筛选框等下拉弹窗在确认选区后从截图中消失的问题。</description>
+<enclosure url="https://github.com/tangxuexx/snaplet/releases/download/v0.1.31/Snaplet-0.1.31-Mac-AppleSilicon.zip" type="application/octet-stream" sparkle:edSignature="LLPjh0QAZtgWB3cvot6OKRpFIkUxe5saC9aTEAH00bLaOmBZglyu2tuufBshp25K2fEj4hsqhRKibPhEBJjOAQ==" length="5678000"/></item></channel></rss>
